@@ -99,6 +99,16 @@
 "name": "de_asc_iphone_10.png",
 "size": 1322143
 },
+"de/preview/ipad.mp4": {
+"md5": "aeeb3128f932116faec1c29dc219a7bf",
+"name": "ipad.mp4",
+"size": 24652809
+},
+"de/preview/iphone.mp4": {
+"md5": "b2afa972e0638e9dd3469f9e4854ce43",
+"name": "iphone.mp4",
+"size": 18085507
+},
 "en/asc_ipad/01.png": {
 "md5": "7a6ee732091456303fb67ab964e60e00",
 "name": "en_asc_ipad_01.png",
