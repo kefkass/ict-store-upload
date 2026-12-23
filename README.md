@@ -1,3 +1,3 @@
 # ict-store-upload
 
-Temporäres Upload-Repo für Store-Medien. Inhalte wurden nach dem Upload entfernt – Repo kann gelöscht werden.
+Transport fuer Store-Medien. Zweig u24542 geleert (23.12.2026).
