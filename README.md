@@ -1,3 +1,3 @@
 # ict-store-upload
 
-Temporäres Upload-Repo für Store-Medien. Inhalte wurden nach dem Upload entfernt – Repo kann gelöscht werden.
+Transport-Zweig 24.623 (Google Ads). Inhalt ist in YouTube und Google Ads, Zweig geleert am 28.12.2026. Kann geloescht werden.
